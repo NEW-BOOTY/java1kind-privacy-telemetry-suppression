@@ -1,0 +1,14 @@
+{
+  "slug": "privacy",
+  "host": "privacy.java1kind.xyz",
+  "url": "https://privacy.java1kind.xyz/",
+  "worker": "j1k-privacy",
+  "d1_name": "j1k-ai-bridge (shared)",
+  "d1_id": "58d33597-3961-4ebb-9952-b5b03ff490b4",
+  "table_prefix": "privacy_",
+  "storage_note": "Dedicated D1 creation failed 7406 (free limit 10/account); shared j1k-ai-bridge with privacy_-prefixed tables per parent directive; no D1 deleted",
+  "route_id": "a66e021c41364c6f895c7d7c45545135",
+  "pattern": "privacy.java1kind.xyz/*",
+  "dns_id": "9cb969292102687a9bdec609f2106251",
+  "dns_type": "AAAA"
+}

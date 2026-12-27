@@ -1,0 +1,29 @@
+{
+  "repository": "NEW-BOOTY/java1kind-privacy-telemetry-suppression",
+  "asset_id": "J1K-0086",
+  "canonical_name": "Privacy & Telemetry Suppression",
+  "created_by": "Devin B. Royal",
+  "copyright": "Copyright \u00a9 2026 Devin B. Royal. All Rights Reserved.",
+  "visibility": "public",
+  "mapping_confidence": "composite",
+  "components": [
+    {
+      "source": "functional-platforms-20261212/projects/privacy",
+      "destination": "privacy",
+      "files": 8
+    },
+    {
+      "source": "java1kind-privacy",
+      "destination": "java1kind-privacy",
+      "files": 7
+    }
+  ],
+  "exclusions": [
+    "credentials and private keys",
+    "environment files except examples/templates",
+    "runtime state and databases",
+    "dependency directories",
+    "logs, backups, archives, and generated build caches",
+    "files over 50 MB"
+  ]
+}
